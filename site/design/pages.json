@@ -825,5 +825,49 @@
     "social_alt": "Ανακαινίζω – Νοικιάζω: από το κενό σπίτι στην αξιοποίηση.",
     "social_width": 1200,
     "social_height": 630
+  },
+  "odigoi--kostos-anakainisis-times-ylikon-oktovrios-2026": {
+    "styles": [
+      "/design.css",
+      "/theme.css",
+      "/polish.css",
+      "/seo-content.css"
+    ],
+    "scripts": [
+      {
+        "src": "/refinements.js",
+        "module": false
+      },
+      {
+        "src": "/theme.js",
+        "module": false
+      }
+    ],
+    "body_class": "guide-article",
+    "title": "Κόστος ανακαίνισης: τι σημαίνει το +5,9% στα υλικά | Arcus Development",
+    "description": "Τα υλικά νέων κατοικιών αυξήθηκαν 5,9% τον Οκτώβριο 2026. Πώς διαβάζετε τον δείκτη και οργανώνετε έναν αναλυτικό προϋπολογισμό ανακαίνισης χωρίς ασάφειες.",
+    "schema": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Κόστος ανακαίνισης: τι σημαίνει η αύξηση 5,9% στα υλικά για τον προϋπολογισμό σας",
+        "dateModified": "2026-12-07",
+        "author": {
+          "@type": "Organization",
+          "name": "Arcus Development"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Arcus Development"
+        },
+        "mainEntityOfPage": "https://arcusdevelopment.gr/el/odigoi/kostos-anakainisis-times-ylikon-oktovrios-2026",
+        "image": "https://arcusdevelopment.gr/assets/social/kostos-anakainisis-times-ylikon-oktovrios-2026.jpg",
+        "datePublished": "2026-12-07"
+      }
+    ],
+    "social_image": "/assets/social/kostos-anakainisis-times-ylikon-oktovrios-2026.jpg",
+    "social_alt": "Ολοκληρωμένη κουζίνα στη Γρηγορίου Παλαμά",
+    "social_width": 1200,
+    "social_height": 630
   }
 }
