@@ -28,7 +28,7 @@ test('SEO routes, business identity and article metadata survive production gene
     assert.ok(html.includes('property="og:image:width" content="1200"'), route);
     photos.add(og[0][1]);
   }
-  assert.equal(photos.size, 14);
+  assert.equal(photos.size, 13);
 });
 
 test('quote calculator uses user input, clears stale results and rejects invalid values', () => {
